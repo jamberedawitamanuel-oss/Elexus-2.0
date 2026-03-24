@@ -1,0 +1,7 @@
+{
+  "name": "Elexus Multimodal AI",
+  "description": "A sophisticated AI assistant named Elexus that supports both real-time voice conversations and text-based chat.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
